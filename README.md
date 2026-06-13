@@ -122,7 +122,7 @@ The system demonstrates how architectural improvements combined with advanced op
 ## 🚀 Installation & Setup
 
 ```bash
-git clone https://github.com/Anush4738/Breast_Cancer_Detection.git
+git clone https://github.com/Anushka261gupta/Breast_Cancer_Detection.git
 cd Breast_Cancer_Detection
 pip install -r requirements.txt
 streamlit run app.py
